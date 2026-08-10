@@ -1,0 +1,15 @@
+{
+  "currency": "PKR",
+  "denomination": "mixed",
+  "version": "v1.10",
+  "backbone": "efficientnet_b4",
+  "app_version": "2.0.0",
+  "saved_at": "2026-08-06T11:28:41.152550",
+  "weights_file": "pkr_v1.10.pth",
+  "epoch": 2,
+  "val_accuracy": 99.58,
+  "val_f1": 0.9948,
+  "val_loss": 0.0408,
+  "dataset_total": 1600,
+  "train_count": 1119
+}

@@ -1,0 +1,112 @@
+{
+  "pkr_v1.0": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.0",
+    "val_f1": 0.99,
+    "val_accuracy": 0.0,
+    "saved_at": "2026-08-05T12:11:36.699250",
+    "weights_file": "pkr_v1.0.pth",
+    "meta_file": "pkr_v1.0_meta.json"
+  },
+  "pkr_v1.1": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.1",
+    "val_f1": 0.9126,
+    "val_accuracy": 92.47,
+    "saved_at": "2026-08-05T12:32:02.553342",
+    "weights_file": "pkr_v1.1.pth",
+    "meta_file": "pkr_v1.1_meta.json"
+  },
+  "pkr_v1.2": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.2",
+    "val_f1": 0.9381,
+    "val_accuracy": 94.98,
+    "saved_at": "2026-08-05T12:44:14.343057",
+    "weights_file": "pkr_v1.2.pth",
+    "meta_file": "pkr_v1.2_meta.json"
+  },
+  "pkr_v1.3": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.3",
+    "val_f1": 0.9691,
+    "val_accuracy": 97.49,
+    "saved_at": "2026-08-05T12:58:54.385864",
+    "weights_file": "pkr_v1.3.pth",
+    "meta_file": "pkr_v1.3_meta.json"
+  },
+  "pkr_v1.4": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.4",
+    "val_f1": 0.9697,
+    "val_accuracy": 97.49,
+    "saved_at": "2026-08-05T13:13:49.645967",
+    "weights_file": "pkr_v1.4.pth",
+    "meta_file": "pkr_v1.4_meta.json"
+  },
+  "pkr_v1.5": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.5",
+    "val_f1": 0.9796,
+    "val_accuracy": 98.33,
+    "saved_at": "2026-08-05T13:24:09.670204",
+    "weights_file": "pkr_v1.5.pth",
+    "meta_file": "pkr_v1.5_meta.json"
+  },
+  "pkr_v1.6": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.6",
+    "val_f1": 0.9394,
+    "val_accuracy": 94.98,
+    "saved_at": "2026-08-05T13:37:26.030065",
+    "weights_file": "pkr_v1.6.pth",
+    "meta_file": "pkr_v1.6_meta.json"
+  },
+  "pkr_v1.7": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.7",
+    "val_f1": 0.9796,
+    "val_accuracy": 98.33,
+    "saved_at": "2026-08-05T14:00:45.680899",
+    "weights_file": "pkr_v1.7.pth",
+    "meta_file": "pkr_v1.7_meta.json"
+  },
+  "pkr_v1.8": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.8",
+    "val_f1": 0.9896,
+    "val_accuracy": 99.16,
+    "saved_at": "2026-08-05T15:30:09.913696",
+    "weights_file": "pkr_v1.8.pth",
+    "meta_file": "pkr_v1.8_meta.json"
+  },
+  "pkr_v1.9": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.9",
+    "val_f1": 0.9789,
+    "val_accuracy": 98.33,
+    "saved_at": "2026-08-06T11:11:03.320072",
+    "weights_file": "pkr_v1.9.pth",
+    "meta_file": "pkr_v1.9_meta.json"
+  },
+  "pkr_v1.10": {
+    "currency": "PKR",
+    "denomination": "mixed",
+    "version": "v1.10",
+    "val_f1": 0.9948,
+    "val_accuracy": 99.58,
+    "saved_at": "2026-08-06T11:28:41.152550",
+    "weights_file": "pkr_v1.10.pth",
+    "meta_file": "pkr_v1.10_meta.json"
+  }
+}

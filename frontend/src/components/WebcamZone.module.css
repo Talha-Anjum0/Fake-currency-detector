@@ -1,0 +1,272 @@
+.webcamContainer {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--border-color);
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 4/3;
+}
+
+.videoElement {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+/* === OVERLAY === */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* Status badge at top */
+.statusBadge {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 99px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.statusBadge[data-state="detected"] {
+  border-color: rgba(245, 158, 11, 0.6);
+  color: #f59e0b;
+}
+
+.statusBadge[data-state="stable"],
+.statusBadge[data-state="captured"] {
+  border-color: rgba(16, 185, 129, 0.6);
+  color: #10b981;
+}
+
+/* === GUIDE BOX === */
+.guide {
+  width: 82%;
+  height: 52%;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 6px;
+  position: relative;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Corner accents */
+.corner {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-color: inherit;
+  border-style: solid;
+  border-width: 0;
+}
+
+.corner:nth-child(1) { border-top-width: 3px; border-left-width: 3px; border-top-left-radius: 4px; }
+.corner:nth-child(2) { border-top-width: 3px; border-right-width: 3px; border-top-right-radius: 4px; }
+.corner:nth-child(3) { border-bottom-width: 3px; border-left-width: 3px; border-bottom-left-radius: 4px; }
+.corner:nth-child(4) { border-bottom-width: 3px; border-right-width: 3px; border-bottom-right-radius: 4px; }
+
+/* === PROGRESS RING === */
+.progressRing {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressSvg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.progressBg {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.1);
+}
+
+.progressFill {
+  fill: none;
+  transition: stroke-dasharray 0.1s linear;
+}
+
+.progressLabel {
+  position: relative;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: white;
+  z-index: 1;
+}
+
+/* === CONTROLS BAR === */
+.controls {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, transparent 100%);
+}
+
+/* Mode toggle pill */
+.modeToggle {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.7);
+  padding: 0.4rem 0.9rem;
+  border-radius: 99px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  width: 100px;
+  text-align: center;
+}
+
+.modeToggle:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.modeActive {
+  background: rgba(16, 185, 129, 0.25);
+  border-color: rgba(16, 185, 129, 0.5);
+  color: #10b981;
+}
+
+/* Capture button */
+.captureBtn {
+  background-color: white;
+  color: #000;
+  border: 3px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  width: 62px;
+  height: 62px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.captureBtn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+}
+
+.captureBtn:active {
+  transform: scale(0.94);
+}
+
+.captureBtn:disabled {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.2);
+  cursor: not-allowed;
+  transform: none;
+}
+
+.captureIcon {
+  width: 26px;
+  height: 26px;
+  stroke: #111;
+}
+
+/* === LOADER OVERLAY === */
+.loaderContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 10, 15, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 10;
+  color: white;
+  gap: 1rem;
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  border-top-color: #10b981;
+  animation: spin 0.9s ease-in-out infinite;
+}
+
+/* === ERROR STATE === */
+.errorContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.errorIcon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1rem;
+  color: var(--error);
+}
+
+.retryBtn {
+  margin-top: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.retryBtn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
